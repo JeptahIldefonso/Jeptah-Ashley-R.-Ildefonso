@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="./profile.jpg" alt="Jeptah Ashley R. Ildefonso" width="160" />
   <h1>Hi, I'm Jeptah Ashley R. Ildefonso</h1>
   <p><strong>Sophomore Computer Science Student &bull; Aspiring Full-Stack Developer</strong></p>
   <p>
