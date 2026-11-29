@@ -3,7 +3,6 @@
   <h1>Hi, I'm Jeptah Ashley R. Ildefonso</h1>
   <p><strong>Sophomore Computer Science Student &bull; Aspiring Full-Stack Developer</strong></p>
   <p>
-    <a href="https://jeptahportfolio.vercel.app/">Portfolio</a> &bull;
     <a href="https://www.linkedin.com/in/jeptah-ashley-ildefonso-1081063a6">LinkedIn</a> &bull;
     <a href="mailto:ildefonsojeptahashleyr@gmail.com">Email</a>
   </p>
@@ -15,7 +14,6 @@
 
 I am **Jeptah Ashley R. Ildefonso**, a Sophomore Computer Science student and aspiring full-stack developer based in Quezon City, Philippines. I enjoy building practical web, desktop, and mobile applications—from offline productivity apps to full-stack ERP and cloud-backed systems—while exploring modern AI-assisted development workflows.
 
-- **Portfolio:** [jeptahportfolio.vercel.app](https://jeptahportfolio.vercel.app/)
 - **Currently Exploring:** Full-stack web development, cloud databases, and AI-powered developer tools
 - **Interests:** Building end-to-end software solutions, clean UI, and relational/cloud database systems
 
@@ -57,6 +55,5 @@ I am **Jeptah Ashley R. Ildefonso**, a Sophomore Computer Science student and as
 
 ## You May Reach Me At
 
-- **Portfolio:** [https://jeptahportfolio.vercel.app/](https://jeptahportfolio.vercel.app/)
 - **LinkedIn:** [Jeptah Ashley Ildefonso](https://www.linkedin.com/in/jeptah-ashley-ildefonso-1081063a6)
 - **Email:** [ildefonsojeptahashleyr@gmail.com](mailto:ildefonsojeptahashleyr@gmail.com)
