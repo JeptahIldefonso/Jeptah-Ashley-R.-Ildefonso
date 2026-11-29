@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./profile.jpg" alt="Jeptah Ashley R. Ildefonso" width="160" />
   <h1>Hi, I'm Jeptah Ashley R. Ildefonso</h1>
-  <p><strong>Sophomore Computer Science Student &bull; Aspiring Full-Stack Developer</strong></p>
+  <p><strong>Sophomore Computer Science Student</strong></p>
   <p>
     <a href="https://www.linkedin.com/in/jeptah-ashley-ildefonso-1081063a6">LinkedIn</a> &bull;
     <a href="mailto:ildefonsojeptahashleyr@gmail.com">Email</a>
@@ -12,7 +12,7 @@
 
 ## About Me
 
-I am **Jeptah Ashley R. Ildefonso**, a Sophomore Computer Science student and aspiring full-stack developer based in Quezon City, Philippines. I enjoy building practical web, desktop, and mobile applications—from offline productivity apps to full-stack ERP and cloud-backed systems—while exploring modern AI-assisted development workflows.
+I am **Jeptah Ashley R. Ildefonso**, a Sophomore Computer Science student based in Quezon City, Philippines. I enjoy building practical web, desktop, and mobile applications—from offline productivity apps to full-stack ERP and cloud-backed systems—while exploring modern AI-assisted development workflows.
 
 - **Currently Exploring:** Full-stack web development, cloud databases, and AI-powered developer tools
 - **Interests:** Building end-to-end software solutions, clean UI, and relational/cloud database systems
